@@ -1,0 +1,26 @@
+# The BrainForge community plugin list. BrainForge reads this file from
+# https://raw.githubusercontent.com/Grubester2001/brainforge-plugins/main/plugins.toml
+# Each entry is checked when installed: its plugin.toml must have the same id and
+# version, and its component the same SHA-256.
+
+[[plugins]]
+id = "word-stats"
+name = "Word stats"
+version = "0.1.0"
+author = "BrainForge"
+description = "Counts words in the active note and the whole vault, and shows {{words}} as a note's word count."
+homepage = "https://github.com/Grubester2001/brainforge-plugins/tree/main/plugins/word-stats"
+manifest = "https://raw.githubusercontent.com/Grubester2001/brainforge-plugins/main/plugins/word-stats/0.1.0/plugin.toml"
+wasm = "https://raw.githubusercontent.com/Grubester2001/brainforge-plugins/main/plugins/word-stats/0.1.0/plugin.wasm"
+sha256 = "9a233e4c4bd932e88fb88a05e7c929c20dd53220f2066e4799ecef70dd197430"
+
+[[plugins]]
+id = "note-count"
+name = "Note count"
+version = "0.1.0"
+author = "BrainForge"
+description = "Counts the vault's notes. Written in C."
+homepage = "https://github.com/Grubester2001/brainforge-plugins/tree/main/plugins/note-count"
+manifest = "https://raw.githubusercontent.com/Grubester2001/brainforge-plugins/main/plugins/note-count/0.1.0/plugin.toml"
+wasm = "https://raw.githubusercontent.com/Grubester2001/brainforge-plugins/main/plugins/note-count/0.1.0/plugin.wasm"
+sha256 = "8035c96542a4c7affb1fc4c4bdaba4ed339245ad753af999d3407eb8f63d8df1"
